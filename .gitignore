@@ -1,0 +1,40 @@
+# Build output
+bin/
+obj/
+[Rr]elease/
+[Dd]ebug/
+artifacts/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Release packages built by build-release.ps1
+release/
+*.zip
+
+# Converted songs and the intermediate files mod2hb writes next to them
+out/
+*.reu
+*_unpacked/
+song.txt
+
+# Local MOD collections used for testing
+MODS/
+
+# Scratch folders used while debugging
+tmpdbg/
+tmprel/
+
+# Python cache from the tools folder
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

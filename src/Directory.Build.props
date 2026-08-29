@@ -1,0 +1,17 @@
+<Project>
+
+  <!-- Version and company information shared by every assembly in the solution. -->
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0.0</InformationalVersion>
+    <Company>Arctic Retro</Company>
+    <Authors>Arctic Retro</Authors>
+    <Product>mod2hb</Product>
+    <Copyright>Written by Arctic Retro 2026. This program is open source.</Copyright>
+    <Description>Converts Amiga MOD modules to Heartbeat Soundtracker songs for the Commodore 64 Ultimate.</Description>
+    <Trademark></Trademark>
+  </PropertyGroup>
+
+</Project>
